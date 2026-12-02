@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Andrea Lattuada</title>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600&display=swap" rel="stylesheet" />
+    <style>
+      :root { --fg: #222; --line: #999; --bg: #fff; --link: #1a4fd6; --bsky: #1185fe; }
+      @media (prefers-color-scheme: dark) {
+        :root { --fg: #ddd; --line: #444; --bg: #111; --link: #7aa2ff; }
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: 'Open Sans', sans-serif;
+        font-size: 11pt;
+        color: var(--fg);
+        background: var(--bg);
+        padding: 40px 16px;
+      }
+      main {
+        max-width: 800px;
+        margin: 0 auto;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 30px 10px;
+      }
+      a { color: var(--link); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      main {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px 20px;
+      }
+      .name { font-weight: 600; font-size: 1.6em; line-height: 1.2; margin-bottom: 8px; }
+      .links { text-align: right; line-height: 1.6; }
+      .handle { display: inline-flex; align-items: center; gap: 6px; }
+      .handle svg { width: 1.1em; height: 1.1em; fill: var(--bsky); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div>
+        <div class="name">Andrea Lattuada</div>
+        <a href="https://andrea.lattuada.me">andrea.lattuada.me</a>
+      </div>
+      <div class="links">
+      <a class="handle"href="https://bsky.app/profile/utaal.dev" aria-label="@utaal.dev on Bluesky">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+        @utaal.dev
+      </a>
+      </div>
+    </main>
+  </body>
+</html>
